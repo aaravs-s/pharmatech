@@ -4,7 +4,7 @@ An automated powder dispenser, it features 8 dispensing slots and a caracsual di
 
 ## Why I made it
 
-Compounding a pill means weighing out several different powders, accurately, one after another by hand that is slow, and a small error in any one powder is the whole dose wrong. I wanted a machine that could hold 8 powders, pick the right one, and dispense exactly the target mass by itself, without letting powders mix. The trick that makes it buildable is sharing the motors every hopper has its own auger and agitator so powder never touches another powder's parts, but only two motors clip into whichever hopper is over the scale  motors doing the work of 16.
+Compounding a pill means weighing out several different powders, accurately, one after another by hand that is slow, and a small error in any one powder is the whole dose wrong. I wanted a machine that could hold 8 powders, pick the right one, and dispense exactly the target mass by itself, without letting powders mix. In order to make it low cost and easy to build I shared the motors. so that every hopper has its own auger and agitator so powder never touches another powder's parts, but only two motors clip into whichever hopper is over the scale  motors doing the work of 16.
 
 ## Pictures
 
@@ -16,9 +16,9 @@ The finished machine
 
 Watch the machine working
 
-- [Full machine dispensing 6 g granulated sugar](https://youtu.be/2B_qoMveCxg) —  The full 8-hopper machine dispensing fixed target, 
+- [Full machine dispensing 6 g granulated sugar](https://youtu.be/2B_qoMveCxg): The full 8-hopper machine dispensing fixed target, 
 
-- [Single doser closed-loop test, 2 g target (1:13)](https://www.youtube.com/watch?v=9py9lcKt120) — Early single-doser test: the touchscreen shows a 2.000 g target, dispensing in progress, and the balance lands at 1.999 g.
+- [Single doser closed-loop test, 2 g target (1:13)](https://www.youtube.com/watch?v=9py9lcKt120): Early single-doser test: the touchscreen shows a 2.000 g target, dispensing in progress, and the balance lands at 1.999 g.
 
 ## Full 3D model
 
@@ -44,7 +44,7 @@ The board was never finalized, so it was scrapped.
 
 ## Wiring
 
-No PCB, so the wiring lives on a half breadboard in a printed mount, with wires secured to one extrusion.
+No PCB, so the wiring is on a half breadboard in a printed mount, with wires secured to one extrusion.
 
 | Function | Arduino pins |
 |---|---|
