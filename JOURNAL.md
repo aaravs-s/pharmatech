@@ -15,7 +15,7 @@ Ok so before i draw anything of my own i want to get how an auger filler works. 
 
 ngl its simpler than I thought it would be tho. Powder sits in a tube on top. Drops down through a funnel into a horizontal barrel. And theres a screw inside the barrel that pushes the powder out the end. One motor at the back turns the screw. Thats the whole machine.
 
-Cap, tube, funnel block, motor, screw, barrel. Like six things. Each one does its own job. The screw is the whole metering idea. Every turn moves a consistent amount of powder. Everything else is just holding powder abvoe it and catching what falls. So what im copying from this design is how it meters, not how its laid out.
+Cap, tube, funnel block, motor, screw, barrel. Like six things in total. Each one does its own job. The screw is the whole metering idea. Every turn moves a consistent amount of powder. Everything else is just holding powder abvoe it and catching what falls. So what im copying from this design is how it meters, not how its laid out.
 
 ![](docs/assets/reference/auger-filler_exploded.png)
 
