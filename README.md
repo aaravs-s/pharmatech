@@ -4,7 +4,7 @@ An automated powder dispenser, it features 8 dispensing slots and a caracsual di
 
 ## Why I made it
 
-Compounding a pill means weighing out several different powders, accurately, one after another by hand that is slow, and a small error in any one powder is the whole dose wrong. I wanted a machine that could hold 8 powders, pick the right one, and dispense exactly the target mass by itself, without letting powders mix. In order to make it low cost and easy to build I shared the motors. so that every hopper has its own auger and agitator so powder never touches another powder's parts, but only two motors clip into whichever hopper is over the scale  motors doing the work of 16.
+Compounding medication traditionally is a very involved and tedious process, you have to mantain incredibly high accuracy while being fast enough to compound several medications. Currently this is manually done at pharmacies however an automated machine could allow pharmacies to compound many more medications every day and be a lot more efficient. Having an automated approach also allows 
 
 ## Pictures
 
