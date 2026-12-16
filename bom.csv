@@ -1,0 +1,27 @@
+Item,Category,Quantity,Unit Price (USD),Line Total (USD),Link,Status,Milestone,Notes
+Bonvoisin Lab Analytical Balance 500g x 0.001g,Sensor,1,115.00,115.00,https://a.co/d/0hR9bBPR,Buy,2,Closed-loop weighing sensor; RS232 output to the Pi.
+"Hosyond 7-inch IPS touchscreen 800x480 (DSI, Pi 4)",Electronics,1,38.99,38.99,https://a.co/d/06i1ZUk2,Buy,2,Operator display for the Pi UI.
+"CableCreation USB-to-RS232 adapter (PL2303, DB9)",Electronics,1,11.99,11.99,https://a.co/d/08KpdQpy,Buy,2,Pi-to-balance serial link.
+"Vilros Raspberry Pi 4 starter kit (4GB, case, 64GB card)",Electronics,1,134.99,134.99,https://www.amazon.com/dp/B07XTRK8D4,Buy,2,Runs app.py and the scale controller.
+"Arduino Nano V3.0 ATmega328P (OSOYOO, CH340, USB-C, cable incl.)",Electronics,1,18.99,18.99,https://osoyoo.store/products/osoyoo-nano-atmega328p-module-ch340-5v-16m-usb-c-micro-controller-board-for-arduino-nano-v3-0?variant=41096193081455,Buy,2,"ADDED - missing from Drive BOM. Motion controller; any Uno-class ATmega328P board works. Price verified Dec 16, 2026."
+BIGTREETECH TMC2209 stepper driver module,Electronics,1,7.89,7.89,https://biqu.equipment/products/btt-tmc2209-stepper-driver?variant=20498074632290,Buy,3,"ADDED as its own line - Drive BOM bundled it in the $30 NEMA 17 line. Drives the actuator (and the first NEMA 17). Price verified Dec 16, 2026."
+"NEMA 17 stepper motor 59Ncm 2A (SunFounder, 48mm, 1m cable)",Motor,1,17.99,17.99,https://www.sunfounder.com/products/nema-17-stepper-motor-bipolar-2a-59ncm84oz-in-48mm-body-4-lead-w-1m-cable-and-connector-compatible-with-3d-printer-cnc?variant=43075870097643,Buy,3,"First auger drive for the Milestone 2-3 build path; superseded by NEMA 23 in the final machine - skip only if building the final state directly. Fills the blank Drive link; Drive listed motor+TMC2209 bundle at $30. Price verified Dec 16, 2026."
+"NEMA 23 integrated closed-loop stepper (UIM5756PM, 1.26Nm)",Motor,2,80.99,161.98,https://a.co/d/08bgEv3a,Buy,4,"Auger + disk drives (built-in encoder/driver). $80.99 is per motor - Drive total counted this line once, corrected here. If the Amazon link is dead, verified alternate: WaveTopSign iHSS57-36-20 2Nm $72 https://www.wavetopsign.com/products/aubalasti-2n-m-nema23-integrated-closed-loop-stepper-motor-5a-36vdc-0-1500rpm-hybrid-servo-motor-and-driver-57x76mm-ihss57-36-20?variant=43602137252089"
+Mini linear rail actuator T6x1 + NEMA 11 (50mm travel),Mechanical,1,49.96,49.96,https://a.co/d/0fofgCT4,Buy,4,Clip-in motor actuator. Drive quantity was blank - set to 1. Drive status is now Received (was Pending).
+8x8mm aluminium plum shaft coupler (2-pack),Mechanical,1,11.99,11.99,https://a.co/d/0g2YKYUk,Buy,3,Motor-to-auger coupling.
+3030 T-slot aluminium extrusion (silver),Mechanical,1,54.99,54.99,https://www.amazon.com/dp/B0F5W96Y9V,Buy,4,Frame.
+3030 corner connectors + T-screws (24-pack),Mechanical,1,24.00,24.00,https://www.amazon.com/dp/B0BS6HPXKL,Buy,4,Frame joints.
+3030 T-nuts + hex socket screws,Mechanical,1,15.00,15.00,https://www.amazon.com/dp/B0F8Z85XWW,Buy,4,Frame fastening.
+M2.5 screw assortment (1400 pcs),Mechanical,1,10.00,10.00,https://www.amazon.com/dp/B0G7H3S568,Buy,,Assembly screws. Drive link was missing https:// - fixed.
+24V 15A switching power supply (360W),Electronics,1,33.99,33.99,https://a.co/d/06hBzdh4,Buy,4,Main 24V rail for motors.
+LM2596 buck converter modules (2-pack),Electronics,1,7.99,7.99,https://a.co/d/04SwvLTO,Buy,4,Adjustable step-down rails.
+UCTRONICS 5V 5A buck converter (2-pack),Electronics,1,14.99,14.99,https://a.co/d/03u8KRa7,Buy,4,Pi 5V rail.
+24V-to-12V buck converter (Nicerity),Electronics,1,7.00,7.00,https://www.amazon.com/dp/B0F1MVR5BQ,Buy,4,12V rail.
+Half breadboard 400 tie-point + ZipWire kit (BUSBOARD BB400),Electronics,1,10.00,10.00,https://www.nassauelectrical.com/products/kit-bb400-zw-breadboard-400-with-zipwire?variant=41431664689215,Buy,4,"ADDED - missing from Drive BOM. Final electronics live on a half breadboard in a printed mount (no PCB). Price verified Dec 16, 2026."
+"KW11-3Z microswitches (10-pack, 5A 250V)",Sensor,1,11.99,11.99,https://www.newegg.com/p/2TP-005G-00G84?item=9SIC5V5KVF2747,Buy,4,"ADDED - missing from Drive BOM. Disk detent switch (Arduino D2); 1 needed, rest are spares. Price verified Dec 16, 2026."
+Food-safe PETG filament (transparent),Misc,2,22.00,44.00,https://www.amazon.com/dp/B0FP34MJ94,Buy,4,Powder-contact printed parts. Drive listed this twice - combined to quantity 2.
+General 3D-printing filament (2kg),Misc,1,30.00,30.00,,Buy,4,Structural printed parts. Drive row had $30 typed in the Link column - cost recovered; add your filament link.
+"Acetone, 1 gallon (Klean-Strip)",Misc,1,20.00,20.00,https://www.homedepot.com/p/Klean-Strip-1-Gal-Acetone-Flammable-Paint-Solvent-GAC18/100141096,Buy,4,Vapor smoothing. Drive also listed Finish Pro acetone at $26.19 via a Bing ad link - buy one gallon only.
+Barcode scanner,Sensor,1,0.00,0.00,https://a.co/d/09XXbyN4,Dropped - do not buy,4,Dropped after the Milestone 3 pivot to powder classification. Excluded from total.
+"Test powders x8 (sugar, salt, cocoa, cinnamon, baking soda, cornstarch, powdered sugar, flour)",Misc,1,,,,Consumable - buy locally,2,Grocery purchase for dosing tests; price varies. Excluded from total.
+TOTAL (buy list),,,,853.72,,,,"Excludes dropped barcode scanner and grocery test powders. Drive sheet total $732.06 undercounts the second NEMA 23 ($80.99) and the $30 filament row, and double-counts acetone; see Notes. Prices from Drive BOM except ADDED rows verified Dec 16, 2026."
