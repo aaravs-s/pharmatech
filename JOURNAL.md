@@ -1535,7 +1535,7 @@ The rest of the final code, the Pi app and the dispenser program, and getting al
 
 ## What I'm doing
 
-The final code, all three pieces, sent bakc and forth by email today. This is the software the machine runs, and it's the same architecture the M2 split started, grown up. And im writing this one down carefully because this is the version that that has to work tomorrow, omg.
+The final code, all three pieces, sent bakc and forth through multiple iterations. This is the software the machine runs, and it's the same architecture the M2 split started, grown up. And im writing this one down carefully because this is the version that that has to work tomorrow, omg.
 
 ## What happened
 
@@ -1567,8 +1567,7 @@ Final software complete and exchanged. Pi app plus dispenser program plus Arduin
 
 ## What's still left to do next time
 
-Demo day, the machine on a table, eight hoppers, and an audience, and everything from the start to nwo gets proven in one afternoon. And I hope it works lol, because there is no version 4 of this day.
-
+Test multiple cycles continously and ensure that it can work consistently. 
 **Total time spent: 5.5 hours**
 
 # November 20: it works end to end
