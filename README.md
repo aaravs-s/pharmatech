@@ -64,7 +64,7 @@ Assembly is relatevely simple compared to other machines, all parts can be custo
 
 I made a full 12-step procedure which is the project SOP (uploaded in repo as text file)
 
-## BOM
+
 
 ## BOM
 This is the full buy list for the machine, it includes every part you would need to build the final machine directly and is seperated into different catagories so if you already had a similar part that could achieve that same functionality you could probably do some modifications and swap it in. In total this costed $852.72
