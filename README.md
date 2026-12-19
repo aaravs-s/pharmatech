@@ -22,7 +22,7 @@ Watch the machine working
 
 ## Full 3D model
 
-The September assembly in CAD with everything such as carousel, funnels, lead screw, actuator, screen, and 3030 frame. This is the model that the image from the table is shown.
+The September assembly in CAD with everything such as the carousel, funnels, lead screw, actuator, screen, and 3030 frame. This is the model that the image from the table is shown.
 
 <img width="713" height="779" alt="image" src="https://github.com/user-attachments/assets/1e567da1-d159-4d4f-b541-9499c4295e6a" />
 
@@ -34,7 +34,7 @@ Onshape: https://cad.onshape.com/documents/e2fb2b451acf286ed66ba165/w/6cd2a32041
 
 ## Schematic
 
-There is no PCB in this machine, There is a schematic. It covers the driver circuit, the Pi connections, and the enable routing. The pcb and schematic files are uploaded however they are scrapped versions of it, they were added incase anyone was wondering how they looked.
+There is no PCB in this machine but I made a a schematic. It covers the driver circuit, the Pi connections, and the enable routing. The pcb and schematic files are uploaded however they are scrapped versions of it, they were added incase anyone was wondering how they looked.
 
 ![PCB schematic: driver, Pi connections, enable routing, drawn properly instead of implied by jumper wire colors.](docs/assets/cad/pcb-schematic.png)
 
