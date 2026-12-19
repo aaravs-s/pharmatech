@@ -4,7 +4,7 @@ An automated powder dispenser, it features 8 dispensing slots and a caracsual di
 
 ## Why I made it
 
-Compounding medication traditionally is a very involved and tedious process, you have to mantain incredibly high accuracy while being fast enough to compound several medications. Currently this is manually done at pharmacies however an automated machine could allow pharmacies to compound many more medications every day and be a lot more efficient. Having an automated approach also allows 
+Compounding medication traditionally is a very involved and tedious process, you have to mantain incredibly high accuracy while being fast enough to compound several medications. Currently this is manually done at pharmacies however an automated machine could allow pharmacies to compound many more medications every day and be a lot more efficient. Having an automated approach also allows for better logging and allows pharmacies to pinpoint painpoints or track back when a specific medication was created.
 
 ## Pictures
 
@@ -16,13 +16,13 @@ The finished machine
 
 Watch the machine working
 
-- [Full machine dispensing 6 g granulated sugar](https://youtu.be/2B_qoMveCxg): The full 8-hopper machine dispensing fixed target, 
+- [Full machine dispensing 6 g granulated sugar](https://youtu.be/2B_qoMveCxg): The full 8-hopper machine dispensing fixed target
 
 - [Single doser closed-loop test, 2 g target (1:13)](https://www.youtube.com/watch?v=9py9lcKt120): Early single-doser test: the touchscreen shows a 2.000 g target, dispensing in progress, and the balance lands at 1.999 g.
 
 ## Full 3D model
 
-The September assembly in CAD — carousel, funnels, lead screw, actuator, screen, and orange 3030 frame. This is the model the machine on the demo table was built from.
+The September assembly in CAD with everything such as carousel, funnels, lead screw, actuator, screen, and 3030 frame. This is the model that the image from the table is shown.
 
 <img width="713" height="779" alt="image" src="https://github.com/user-attachments/assets/1e567da1-d159-4d4f-b541-9499c4295e6a" />
 
@@ -34,7 +34,7 @@ Onshape: https://cad.onshape.com/documents/e2fb2b451acf286ed66ba165/w/6cd2a32041
 
 ## Schematic
 
-There is no PCB in this machine, There is a schematic. It covers the driver circuit, the Pi connections, and the enable routing. The pcb files are uploaded however they are scrapped versions of it, they were added incase anyone was wondering how they looked.
+There is no PCB in this machine, There is a schematic. It covers the driver circuit, the Pi connections, and the enable routing. The pcb and schematic files are uploaded however they are scrapped versions of it, they were added incase anyone was wondering how they looked.
 
 ![PCB schematic: driver, Pi connections, enable routing, drawn properly instead of implied by jumper wire colors.](docs/assets/cad/pcb-schematic.png)
 
@@ -53,7 +53,6 @@ No PCB, so the wiring is on a half breadboard in a printed mount, with wires sec
 | Linear actuator (TMC2209) | STEP D6, DIR D7 |
 | Detent switch | COM → GND, NO → D2 |
 
-Rules, written in the sketch header: the actuator must be raised before any disk command; actuator, disk, and auger never move at the same time; actuator position is tracked in software only, there are no limit switches for actuator, only for rotating carasoul; the disk moves clockwise only. `SET SLOT n` replies `DONE DISK SLOT n`; an indexing error invalidates the stored position.
 
 ## How it works
 
@@ -73,21 +72,6 @@ Tested on 8 powders: granulated sugar, table salt, cocoa, ground cinnamon, bakin
 Assembly is relatevely simple compared to other machines, all parts can be custom made and the only mechanical part you need to buy is 3030 extrusion and T-Nuts which you can ethier handsaw or bansaw. For the most part the rest of the things you need to buy are ethier sensors, motors, etc. You will need to lasercut/3dp the rest of the mechanical parts. You can view the the onshape to see how to assemble the mechanism. 
 
 
-**Raspberry Pi 4: the app:**
-
-1. Install the Pi programs on the Pi 4 with the 7" 800×480 touchscreen attached.
-2. Run the touchscreen app:
-   ```
-   python3 app.py
-   ```
-   CustomTkinter, fullscreen, titled "Compounding Doser." It owns recipes and positioning, passes `ARDUINO_PORT` and `DISK_CURRENT_SLOT` to the dispenser, and logs everything to CSV.
-3. Or dispense one powder directly, for testing:
-   ```
-   python3 motor_scale_controller.py 5.0 "Cornstarch"
-   ```
-   That program dispenses one powder to one target using scale feedback. It does not move the actuator or the disk.
-
-The three pieces: `app.py`, `motor_scale_controller.py`, and the Arduino sketch code are all uploaded
 
 ## Operating it
 
